@@ -3,464 +3,333 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Hunate | Researching better ways to live on Earth — Khem Raj Pradhan</title>
-<meta name="description" content="Hunate is Khem Raj Pradhan's research on living in balance with nature and technology. Since 2013, from Damak, Nepal, with co-founder Ganga (Merina) Bishwakarma. Ideology, projects (Hunate Movement, Hunate HQ) and four businesses (Culture Farm, Eco Hotel, Open School, Life Studio). Nine free books.">
-<meta name="theme-color" content="#F4F7F8">
+<title>Hunate | Researching better ways to live on Earth | Khem Raj Pradhan</title>
+<meta name="description" content="Hunate is Khem Raj Pradhan's research on living in balance with nature and technology. Since 2013, from Damak, Nepal, with co-founder Ganga (Merina) Bishwakarma. Ideology, projects and four businesses. Nine free books.">
+<meta name="theme-color" content="#F5F0E8">
+<link rel="canonical" href="https://khemrajpradhan.com.np/hunate/">
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="Khem Raj Pradhan">
+<meta property="og:locale" content="en_GB">
 <meta property="og:title" content="Hunate | Researching better ways to live on Earth">
 <meta property="og:description" content="Khem Raj Pradhan's research on living in balance with nature and technology. Since 2013, Damak, Nepal.">
-<meta property="og:image" content="https://khemrajpradhan.com.np/assets/img/og-image.jpg">
+<meta property="og:url" content="https://khemrajpradhan.com.np/hunate/">
+<meta property="og:image" content="https://khemrajpradhan.com.np/assets/img/hunate/og-hunate.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Hunate HQ">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@khemrajpradhan_">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Merriweather:ital,wght@0,300;0,400;0,700;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/css/base.css">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Outfit:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/base.css">
+<link rel="preload" as="image" href="/assets/img/hunate/hunate-hero.webp" fetchpriority="high">
 <style>
-body.hunate{
-  --prana:#A42A28; --prana-soft:rgba(164,42,40,.07);
-  --shunya:#F4F7F8; --shunya-2:#DBE7EB;
-  --clay:#46474A; --stone:#6E767C; --sand:#1A1A17;
-  --paper:#FFFFFF; --line:rgba(23,33,38,.12);
-  --akasha:#3E6472; --akasha-deep:#2C4954;
-  --accent:var(--prana);
-  background:var(--shunya); color:var(--sand);
-  font-family:'Merriweather',serif;
-}
-body.hunate h1,body.hunate h2,body.hunate h3,body.hunate h4{font-family:'Montserrat',sans-serif;color:var(--sand);font-weight:700;letter-spacing:-.01em}
-body.hunate .eyebrow{font-family:'Montserrat',sans-serif;font-weight:600;font-size:.7rem;letter-spacing:.24em;color:var(--prana)}
-body.hunate .brand{font-family:'Montserrat',sans-serif;color:var(--sand);font-weight:700}
-body.hunate .brand em{color:var(--prana);font-style:normal}
+/* Hunate page accent = Hunate red, same as the Hunate door on Home */
+body.hunate{--accent:#A42A28;--accent-soft:rgba(164,42,40,.14)}
+.whero-bg img{object-position:50% 45%}
+.hmark{width:150px;height:auto;margin:0 0 4px -18px}
+.hunate .whero-veil{background:linear-gradient(to top,var(--cream) 1%,rgba(245,240,232,.55) 32%,rgba(245,240,232,.12) 64%),linear-gradient(to right,rgba(245,240,232,.9) 0%,rgba(245,240,232,.72) 38%,rgba(245,240,232,0) 70%)}
 
-/* light header + subnav */
-body.hunate header{background:rgba(244,247,248,.82);backdrop-filter:blur(16px) saturate(160%);-webkit-backdrop-filter:blur(16px) saturate(160%)}
-body.hunate header.scrolled{background:rgba(244,247,248,.97);border-color:var(--line);box-shadow:0 4px 24px rgba(23,33,38,.06)}
-body.hunate .menu a{color:var(--clay);font-family:'Montserrat',sans-serif;font-size:.86rem}
-body.hunate .menu a:hover,body.hunate .menu a.here{color:var(--sand)}
-body.hunate .menu a::after,body.hunate .menu a.here::after{background:var(--prana)}
-body.hunate .menu a.cta{background:var(--prana);color:#fff}
-body.hunate .menu a.cta:hover{background:var(--akasha-deep)}
-body.hunate .nav-sep{background:var(--prana)}
-body.hunate .burger span{background:var(--sand)}
-body.hunate .mobile{background:rgba(255,255,255,.98)}
-body.hunate .mobile a{color:var(--sand);font-family:'Montserrat',sans-serif}
-body.hunate .mobile a.cta{background:var(--prana);color:#fff}
-body.hunate .subnav{background:rgba(255,255,255,.9);border-bottom:1px solid var(--line)}
-body.hunate .subnav a{color:var(--stone);font-family:'Montserrat',sans-serif;font-size:.8rem}
-body.hunate .subnav a:hover{color:var(--sand)}
-body.hunate .subnav a.on{color:var(--prana)}
-body.hunate .subnav .nav-label{color:var(--prana);font-family:'Montserrat',sans-serif}
-body.hunate .bar{background:var(--prana)}
+/* idea */
+.lead-wrap{max-width:760px;margin:0 auto 40px;text-align:center}
+.lead-wrap p{font-size:1.12rem;line-height:1.9;color:var(--ink);margin-bottom:18px}
+.lead-wrap strong{color:var(--accent);font-weight:500}
+.tri{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.trio{background:var(--cream-3);border:1px solid var(--accent-soft);padding:30px;text-align:center}
+.trio .k{font-family:'Cormorant Garamond',serif;font-size:2rem;font-weight:600;line-height:1}
+.trio .k em{color:var(--accent);font-style:italic}
+.trio p{color:var(--ink);font-size:.95rem;margin-top:10px}
+.notwe{text-align:center;margin-top:34px;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.35rem;color:var(--ink)}
+.notwe b{color:var(--accent);font-weight:600}
 
-/* buttons */
-body.hunate .btn{background:var(--prana);color:#fff;font-family:'Montserrat',sans-serif;font-weight:600}
-body.hunate .btn:hover{background:var(--akasha-deep)}
-.btn-akasha{display:inline-block;font-family:'Montserrat',sans-serif;font-weight:600;font-size:.92rem;color:var(--sand);border:1px solid var(--akasha);padding:14px 28px;transition:.3s}
-.btn-akasha:hover{background:var(--akasha);color:#fff}
-
-/* hero */
-.hhero{position:relative;min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;overflow:hidden}
-.hhero-bg{position:absolute;inset:0;background:url('../assets/img/hunate/hunate-hero.webp') center/cover;transform:scale(1.06)}
-.hhero-veil{position:absolute;inset:0;background:radial-gradient(ellipse 76% 76% at 50% 42%,rgba(244,247,248,.5),rgba(244,247,248,.92) 82%),linear-gradient(rgba(244,247,248,.62),rgba(244,247,248,.88))}
-.hhero-inner{position:relative;z-index:2;padding:90px 20px 60px;max-width:840px}
-.hlogo{width:min(330px,74%);margin-top:-30px!important;margin-bottom:6px!important;height:auto;margin:0 auto 30px;display:block;filter:drop-shadow(0 10px 30px rgba(23,33,38,.13))}
-.hsplit{font-family:'Montserrat',sans-serif;font-weight:700;font-size:.72rem;letter-spacing:.34em;color:var(--stone);margin-bottom:26px}
-.hsplit b{color:var(--prana);font-weight:700}
-.hhero h1{font-family:'Montserrat',sans-serif;font-style:normal;font-weight:500;font-size:clamp(1.5rem,3.6vw,2.3rem);color:var(--sand);line-height:1.3;margin-bottom:22px}
-.hhero p{max-width:580px;margin:0 auto 32px;color:var(--clay);font-size:1.02rem;line-height:1.9}
-.hhero-cta{display:flex;gap:18px;justify-content:center;flex-wrap:wrap}
-
-/* sections */
-.hband{padding:108px 0}
-.hband.alt{background:var(--shunya-2)}
-.hhead{max-width:720px;margin:0 auto 50px;text-align:center}
-.hhead h2{font-size:clamp(1.9rem,4.4vw,2.9rem);margin-top:12px}
-.hhead p{color:var(--clay);margin-top:14px;line-height:1.9}
-.prana-rule{width:48px;height:3px;background:var(--prana);margin:0 auto 0}
-
-/* pillars */
-.pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:20px}
-.pillar{text-align:center;padding:34px 24px;border:1px solid var(--line);background:var(--paper);transition:.3s}
-.pillar:hover{border-color:var(--prana);background:var(--prana-soft)}
-.pillar .pk{font-family:'Montserrat',sans-serif;font-weight:700;font-size:1.5rem;color:var(--sand)}
-.pillar .pk b{color:var(--prana)}
-.pillar .pd{color:var(--clay);font-size:.92rem;margin-top:10px;line-height:1.8}
-.idea-lead{max-width:780px;margin:0 auto 10px;text-align:center}
-.idea-lead p{color:var(--sand);font-size:1.12rem;line-height:1.95;margin-bottom:20px}
-.idea-lead p strong{color:var(--prana)}
-.notwe{text-align:center;font-family:'Montserrat',sans-serif;font-weight:600;letter-spacing:.04em;color:var(--stone);margin-top:34px;font-size:.95rem}
-.notwe b{color:var(--sand)}
+/* how it grew */
+.grp{display:flex;align-items:baseline;gap:16px;margin:54px 0 18px;border-bottom:1px solid var(--gold-dim);padding-bottom:10px}
+.grp:first-of-type{margin-top:0}
+.grp h3{font-size:1.7rem}
+.grp span{font-size:.92rem;color:var(--ash)}
+.cards{display:grid;gap:20px}
+.cards.c3{grid-template-columns:repeat(3,1fr)}
+.cards.c4{grid-template-columns:repeat(4,1fr)}
+.pcard{display:flex;flex-direction:column;background:var(--cream);border:1px solid var(--accent-soft);border-top:3px solid var(--pc);padding:26px 24px;transition:transform .3s var(--ease),box-shadow .3s}
+.pcard:hover{transform:translateY(-3px);box-shadow:0 14px 34px rgba(0,0,0,.07)}
+.pcard .pn{font-family:'JetBrains Mono',monospace;font-size:.6rem;letter-spacing:.18em;text-transform:uppercase;color:var(--ash)}
+.pcard h3{font-size:1.4rem;margin:8px 0 8px}
+.pcard p{color:var(--ink);font-size:.94rem;line-height:1.7;flex:1}
+.pcard .go{font-size:.84rem;font-weight:500;color:var(--accent);margin-top:16px}
+.plan{text-align:center;max-width:720px;margin:46px auto 0;color:var(--ink);font-size:1.02rem}
+.plan strong{color:var(--obsidian);font-weight:600}
 
 /* story */
-.story-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
-.story-grid img{width:100%;aspect-ratio:3/2;object-fit:cover;filter:grayscale(.04) contrast(1.02)}
-.story-grid h2{font-size:clamp(1.8rem,4vw,2.6rem);margin-bottom:18px}
-.story-grid p{color:var(--clay);margin-bottom:16px;line-height:1.95}
-.story-grid p strong{color:var(--sand)}
+.about-grid{display:grid;grid-template-columns:.9fr 1fr;gap:64px;align-items:center}
+.about-grid img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.about-body p{margin-bottom:20px;color:var(--ink);font-size:1.06rem;line-height:1.9}
+.about-body p strong{color:var(--obsidian);font-weight:600}
+.about-body p:first-of-type::first-letter{font-family:'Cormorant Garamond',serif;font-size:4rem;font-weight:600;line-height:.8;float:left;margin:6px 14px 0 0;color:var(--accent)}
+.about-body h2{font-size:clamp(2rem,4.4vw,3rem);margin:12px 0 22px}
+.actions{display:flex;gap:24px;align-items:center;flex-wrap:wrap;margin-top:8px}
 
-/* works gallery */
-.works{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-.work{position:relative;aspect-ratio:1;overflow:hidden}
-.work img{width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease);filter:grayscale(.04)}
-.work:hover img{transform:scale(1.07)}
-.work-cap{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;padding:20px;background:linear-gradient(to top,rgba(20,24,28,.86),transparent 60%)}
-.work-cap b{font-family:'Montserrat',sans-serif;font-weight:600;font-size:1rem;color:#fff}
-.work-cap span{font-size:.82rem;color:rgba(255,255,255,.82);margin-top:2px}
+/* works */
+.works{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.works figure img{width:100%;aspect-ratio:1;object-fit:cover}
+.works figcaption{margin-top:12px;text-align:center}
+.works figcaption b{display:block;font-family:'Cormorant Garamond',serif;font-size:1.3rem;font-weight:600}
+.works figcaption span{font-family:'JetBrains Mono',monospace;font-size:.6rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ash)}
 
-/* cosmic band (full-bleed photo quote) */
-.cosmic{position:relative;min-height:60vh;display:flex;align-items:center;justify-content:center;text-align:center;overflow:hidden}
-.cosmic-bg{position:absolute;inset:0;background:url('../assets/img/hunate/hunate-band.webp') center/cover}
-.cosmic-veil{position:absolute;inset:0;background:rgba(20,24,28,.62)}
-.cosmic-q{position:relative;z-index:2;max-width:760px;padding:60px 24px}
-.cosmic-q p{font-family:'Merriweather',serif;font-style:italic;font-size:clamp(1.6rem,3.8vw,2.6rem);color:#F7FAFB;line-height:1.4}
-.cosmic-q .by{font-family:'Montserrat',sans-serif;font-size:.7rem;letter-spacing:.24em;text-transform:uppercase;color:#E7938F;margin-top:20px}
-
-/* vision 777 */
-.vision-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:20px}
-.seven{text-align:center;padding:36px 20px;border:1px solid var(--line);background:var(--paper)}
-.seven .n{font-family:'Montserrat',sans-serif;font-weight:700;font-size:3.4rem;color:var(--prana);line-height:1}
-.seven .l{font-family:'Montserrat',sans-serif;font-weight:600;font-size:1rem;color:var(--sand);margin-top:8px}
-.seven .d{color:var(--clay);font-size:.88rem;margin-top:8px;line-height:1.7}
-.vision-note{text-align:center;max-width:760px;margin:40px auto 0;color:var(--clay);line-height:1.95}
-.vision-note strong{color:var(--sand)}
+/* quote band (same as Hire) */
+.vow-band{position:relative;min-height:380px;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.vow-band img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.vow-band .vov{position:absolute;inset:0;background:linear-gradient(rgba(13,13,11,.66),rgba(13,13,11,.58))}
+.vow-band .q{position:relative;z-index:2;max-width:680px;text-align:center;padding:56px 28px}
+.vow-band .q .e{font-family:'JetBrains Mono',monospace;font-size:.62rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-light);display:block;margin-bottom:16px}
+.vow-band .q p{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:clamp(1.6rem,3.4vw,2.4rem);line-height:1.38;color:var(--cream)}
 
 /* books */
-.books{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
-.book{display:flex;gap:20px;padding:26px;border:1px solid var(--line);background:var(--paper);transition:.3s}
-.book:hover{border-color:var(--prana);box-shadow:0 10px 30px rgba(23,33,38,.06)}
-.book .spine{width:46px;flex:none;background:linear-gradient(var(--prana),#6e1f1d);position:relative;border-radius:2px}
-.book .spine::after{content:'';position:absolute;left:6px;top:8px;bottom:8px;width:1px;background:rgba(255,255,255,.3)}
-.book .bx h4{font-family:'Montserrat',sans-serif;font-size:1.05rem;margin-bottom:6px;line-height:1.3}
-.book .bx p{color:var(--clay);font-size:.86rem;line-height:1.65;margin-bottom:12px}
-.book .soon{display:inline-block;font-family:'Montserrat',sans-serif;font-size:.66rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--akasha);border:1px solid var(--akasha);padding:5px 12px}
-.book .bdl{display:inline-flex;align-items:center;gap:7px;font-family:'Montserrat',sans-serif;font-size:.66rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#fff;background:var(--prana);padding:7px 14px;transition:.3s}
-.book .bdl:hover{background:var(--akasha-deep);color:#fff}
+.books{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.book{display:flex;gap:20px;background:var(--cream-3);border:1px solid var(--accent-soft);padding:24px;transition:transform .3s var(--ease),box-shadow .3s}
+.book:hover{transform:translateY(-3px);box-shadow:0 14px 34px rgba(0,0,0,.07)}
+.book img{width:88px;height:132px;flex:none;object-fit:cover;box-shadow:0 8px 20px rgba(0,0,0,.16)}
+.book .bn{font-family:'JetBrains Mono',monospace;font-size:.58rem;letter-spacing:.18em;text-transform:uppercase;color:var(--accent)}
+.book h3{font-size:1.3rem;margin:4px 0 6px}
+.book p{color:var(--ink);font-size:.88rem;line-height:1.6;margin-bottom:12px}
+.book .btn-line{font-size:.84rem}
+.center-cta{text-align:center;margin-top:38px}
 
 /* join */
-.roles{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:10px}
-.role h4{font-family:'Montserrat',sans-serif;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--prana);margin-bottom:12px;font-weight:600}
-.role ul li{color:var(--clay);font-size:.92rem;padding:3px 0;line-height:1.5}
-.joinflow{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin:46px 0}
-.jf{text-align:center;padding:26px}
-.jf .n{font-family:'Montserrat',sans-serif;font-weight:700;color:var(--prana);font-size:1.6rem}
-.jf h4{margin:8px 0 6px;font-size:1.1rem}
-.jf p{color:var(--clay);font-size:.9rem;line-height:1.7}
+.roles{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:0 auto 50px;max-width:980px}
+.pill{font-size:.82rem;padding:8px 18px;border:1px solid var(--accent-soft);color:var(--ink);background:var(--cream-3);transition:.3s}
+.pill:hover{background:var(--accent);color:var(--cream);border-color:var(--accent)}
+.phases{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.phase{background:var(--cream);padding:30px;border:1px solid var(--accent-soft)}
+.phase .n{font-family:'Cormorant Garamond',serif;font-size:2.2rem;font-style:italic;color:var(--accent);line-height:1;margin-bottom:10px}
+.phase h4{font-size:1.3rem;margin-bottom:8px}
+.phase p{color:var(--ink);font-size:.95rem}
+.doors{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:40px}
+.doors a{font-size:.86rem;font-weight:500;padding:11px 20px;border:1px solid var(--obsidian);transition:background .3s,color .3s,transform .3s}
+.doors a:hover{background:var(--obsidian);color:var(--cream);transform:translateY(-2px)}
+.doors a.main{background:var(--obsidian);color:var(--cream)}
+.doors a.main:hover{background:var(--terracotta);border-color:var(--terracotta)}
 
 /* contact */
-.hcontact{text-align:center;padding:96px 0 60px;background:var(--shunya-2)}
-.hcontact h2{font-size:clamp(2rem,4.4vw,3rem)}
-.hcontact p{color:var(--clay);max-width:560px;margin:14px auto 32px;line-height:1.9}
-.hchannels{display:flex;justify-content:center;gap:14px;flex-wrap:wrap;margin-bottom:42px}
-.hchannels a{display:inline-flex;align-items:center;gap:9px;padding:13px 22px;border:1px solid var(--line);color:var(--sand);font-family:'Montserrat',sans-serif;font-size:.86rem;transition:.3s}
-.hchannels a svg{width:17px;height:17px;fill:currentColor}
-.hchannels a.wa:hover{background:#25D366;border-color:#25D366;color:#fff}
-.hchannels a:hover{border-color:var(--prana);color:var(--prana)}
-.hfoot{border-top:1px solid var(--line);padding-top:26px;max-width:1180px;margin:0 auto;padding-left:40px;padding-right:40px}
-.hfoot .pillline{font-family:'Montserrat',sans-serif;font-size:.74rem;letter-spacing:.18em;text-transform:uppercase;color:var(--prana)}
-.hfoot .tag{font-family:'Merriweather',serif;font-style:italic;color:var(--clay);margin-top:8px}
-.hfoot .copy{font-size:.76rem;color:var(--stone);margin-top:8px}
+.ch-map{background:var(--cream-3);color:var(--obsidian);border-color:var(--gold-dim)}
+.ch-map:hover{border-color:var(--accent);color:var(--accent);transform:translateY(-2px)}
+.srows{display:grid;grid-template-columns:repeat(3,auto);justify-content:center;gap:26px 48px;margin-bottom:48px}
+.srow .who{font-family:'JetBrains Mono',monospace;font-size:.6rem;letter-spacing:.16em;text-transform:uppercase;color:var(--ash);margin-bottom:10px}
+.srow .socials{margin-bottom:0}
+.srow .socials a{width:38px;height:38px}
 
 @media(max-width:980px){
-  .pillars,.works,.vision-grid,.roles,.joinflow{grid-template-columns:1fr}
-  .story-grid{grid-template-columns:1fr;gap:26px}
-  .story-grid .rv:first-child{order:-1}
-  .books{grid-template-columns:1fr}
-  .works{grid-template-columns:1fr 1fr}
+  .tri,.cards.c3,.phases{grid-template-columns:1fr}
+  .cards.c4,.works,.books{grid-template-columns:1fr 1fr}
+  .about-grid{grid-template-columns:1fr;gap:30px}
+  .srows{grid-template-columns:repeat(2,auto)}
 }
-@media(max-width:680px){.works{grid-template-columns:1fr}}
-
-/* five parts */
-.parts{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;margin-top:20px}
-.part{display:flex;flex-direction:column;padding:28px 22px;border:1px solid var(--line);border-top:3px solid var(--pc,var(--prana));background:var(--paper);transition:.3s;color:var(--sand)}
-.part:hover{border-color:var(--prana);border-top-color:var(--pc,var(--prana));box-shadow:0 10px 30px rgba(23,33,38,.06)}
-.part .pn{font-family:'Montserrat',sans-serif;font-size:.66rem;font-weight:600;letter-spacing:.2em;color:var(--stone)}
-.part h3{font-family:'Montserrat',sans-serif;font-size:1.08rem;line-height:1.3;margin:8px 0 10px}
-.part p{color:var(--clay);font-size:.88rem;line-height:1.7;flex:1}
-.part .go{font-family:'Montserrat',sans-serif;font-size:.74rem;font-weight:600;letter-spacing:.06em;color:var(--prana);margin-top:16px}
-.story-grid .btn-akasha{margin-top:8px}
-/* book covers */
-.books.nine{grid-template-columns:repeat(3,1fr)}
-.book .cover{width:92px;flex:none;align-self:flex-start;aspect-ratio:2/3;object-fit:cover;box-shadow:0 6px 18px rgba(23,33,38,.18)}
-.book .bn{font-family:'Montserrat',sans-serif;font-size:.62rem;font-weight:600;letter-spacing:.2em;color:var(--stone);display:block;margin-bottom:4px}
-.libmore{text-align:center;margin-top:30px}
-/* ways in */
-.doors{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:6px}
-.doors .btn-akasha{padding:11px 20px;font-size:.84rem}
-/* icon contact + socials */
-.hicons{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-bottom:34px}
-.hicons a,.hsoc a{width:46px;height:46px;display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--line);color:var(--sand);background:var(--paper);transition:.3s}
-.hicons a svg,.hsoc a svg{width:18px;height:18px;fill:currentColor}
-.hicons a:hover,.hsoc a:hover{border-color:var(--prana);color:var(--prana);transform:translateY(-2px)}
-.hicons a.wa:hover{background:#25D366;border-color:#25D366;color:#fff}
-.hsocs{display:grid;grid-template-columns:repeat(4,auto);justify-content:center;gap:22px 40px;margin-bottom:46px}
-.hsocrow{text-align:center}
-.hsocrow .who{font-family:'Montserrat',sans-serif;font-size:.7rem;font-weight:600;letter-spacing:.08em;color:var(--stone);margin-bottom:10px}
-.hsoc{display:flex;gap:8px;justify-content:center}
-.hsoc a{width:38px;height:38px}
-.hsoc a svg{width:15px;height:15px}
-@media(max-width:1100px){.parts{grid-template-columns:repeat(3,1fr)}.hsocs{grid-template-columns:repeat(2,auto)}}
-@media(max-width:980px){.books.nine{grid-template-columns:1fr}}
-@media(max-width:680px){.parts{grid-template-columns:1fr}.hsocs{grid-template-columns:1fr}}
-.parts.g3{grid-template-columns:repeat(3,1fr)}
-.parts.g4{grid-template-columns:repeat(4,1fr)}
-.grp{font-family:'Montserrat',sans-serif;font-size:.72rem;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:var(--prana);text-align:center;margin:44px 0 0}
-.grp:first-of-type{margin-top:10px}
-.grp span{display:block;font-family:'Merriweather',serif;font-size:.86rem;letter-spacing:0;text-transform:none;color:var(--clay);font-weight:400;margin-top:6px}
-.story-links{display:flex;gap:14px;flex-wrap:wrap}
-.hsocs{grid-template-columns:repeat(3,auto)!important}
-@media(max-width:1100px){.parts.g4{grid-template-columns:repeat(2,1fr)}.hsocs{grid-template-columns:repeat(2,auto)!important}}
-@media(max-width:680px){.parts.g3,.parts.g4{grid-template-columns:1fr}.hsocs{grid-template-columns:1fr!important}}
+@media(max-width:640px){
+  .cards.c4,.works,.books,.srows{grid-template-columns:1fr}
+  .grp{flex-direction:column;gap:2px}
+  .wrap{padding:0 22px}
+}
 </style>
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="/assets/img/favicon-16.png">
 <link rel="icon" href="/assets/img/favicon.ico">
 <link rel="apple-touch-icon" sizes="180x180" href="/assets/img/apple-touch-icon.png">
 <link rel="manifest" href="/manifest.json">
-<link rel="canonical" href="https://khemrajpradhan.com.np/hunate/">
-<meta property="og:url" content="https://khemrajpradhan.com.np/hunate/">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Hunate", "alternateName": "हुनाते", "url": "https://hunate.org", "email": "mail@hunate.org", "description": "Independent research on living in balance among humanity, nature and technology. Since 2013, Damak, Nepal.", "founder": [{"@type": "Person", "name": "Khem Raj Pradhan", "url": "https://khemrajpradhan.com.np/"}, {"@type": "Person", "name": "Ganga (Merina) Bishwakarma", "url": "https://gangabishwakarma.com.np/"}], "sameAs": ["https://www.youtube.com/@hunatehq", "https://www.facebook.com/hunatehq", "https://www.instagram.com/hunatehq", "https://www.tiktok.com/@hunatehq", "https://www.youtube.com/@hunatemovement", "https://www.facebook.com/hunatemovement", "https://www.instagram.com/hunatemovement", "https://www.tiktok.com/@hunatemovement", "https://www.youtube.com/@hunateculturefarm", "https://www.facebook.com/hunateculturefarm", "https://www.instagram.com/hunateculturefarm", "https://www.tiktok.com/@hunateculturefarm", "https://www.youtube.com/@hunateecohotel", "https://www.facebook.com/hunateecohotel", "https://www.instagram.com/hunateecohotel", "https://www.tiktok.com/@hunateecohotel", "https://www.youtube.com/@hunateopenschool", "https://www.facebook.com/hunateopenschool", "https://www.instagram.com/hunateopenschool", "https://www.tiktok.com/@hunateopenschool", "https://www.youtube.com/@hunatelifestudio", "https://www.facebook.com/hunatelifestudio", "https://www.instagram.com/hunatelifestudio", "https://www.tiktok.com/@hunatelifestudio", "https://www.linkedin.com/company/hunate-hq"]}</script>
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "Organization", "name": "Hunate", "alternateName": "हुनाते", "url": "https://hunate.org", "logo": "https://khemrajpradhan.com.np/assets/img/hunate/logo-hq-stacked.svg", "email": "mail@hunate.org", "description": "Independent research on living in balance among humanity, nature and technology. Since 2013, Damak, Nepal.", "founder": [{"@type": "Person", "name": "Khem Raj Pradhan", "url": "https://khemrajpradhan.com.np/"}, {"@type": "Person", "name": "Ganga (Merina) Bishwakarma", "url": "https://gangabishwakarma.com.np/"}], "sameAs": ["https://www.youtube.com/@hunatehq", "https://www.facebook.com/hunatehq", "https://www.instagram.com/hunatehq", "https://www.tiktok.com/@hunatehq", "https://www.youtube.com/@hunatemovement", "https://www.facebook.com/hunatemovement", "https://www.instagram.com/hunatemovement", "https://www.tiktok.com/@hunatemovement", "https://www.youtube.com/@hunateculturefarm", "https://www.facebook.com/hunateculturefarm", "https://www.instagram.com/hunateculturefarm", "https://www.tiktok.com/@hunateculturefarm", "https://www.youtube.com/@hunateecohotel", "https://www.facebook.com/hunateecohotel", "https://www.instagram.com/hunateecohotel", "https://www.tiktok.com/@hunateecohotel", "https://www.youtube.com/@hunateopenschool", "https://www.facebook.com/hunateopenschool", "https://www.instagram.com/hunateopenschool", "https://www.tiktok.com/@hunateopenschool", "https://www.youtube.com/@hunatelifestudio", "https://www.facebook.com/hunatelifestudio", "https://www.instagram.com/hunatelifestudio", "https://www.tiktok.com/@hunatelifestudio", "https://www.linkedin.com/company/hunate-hq"]}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://khemrajpradhan.com.np/"}, {"@type": "ListItem", "position": 2, "name": "Hunate", "item": "https://khemrajpradhan.com.np/hunate/"}]}]</script>
 </head>
 <body class="hunate">
+<a class="skip" href="#main">Skip to content</a>
 <div class="bar" id="bar"></div>
 
 <header id="hdr">
   <div class="wrap nav">
-    <a href="../index.html" class="brand">Khem Raj <em>Pradhan</em></a>
-    <nav class="menu">
-  <a href="../index.html">Home</a>
-  <a href="../hire/">Hire Khem</a>
+    <a href="/" class="brand">Khem Raj <em>Pradhan</em></a>
+    <nav class="menu" aria-label="Main">
+  <a href="/">Home</a>
+  <a href="/hire/">Hire Khem</a>
   <span class="nav-sep"></span>
-  <a href="index.html" class="here">Hunate</a>
-  <a href="https://hunate.org/movement/join/" target="_blank" rel="noopener" class="cta">Join</a>
+  <a href="/hunate/" class="here" aria-current="page">Hunate</a>
+  <a href="https://hunate.org/movement/join/" target="_blank" rel="noopener" class="cta">Join Hunate</a>
 </nav>
-    <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+    <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="mobile"><span></span><span></span><span></span></button>
   </div>
 </header>
-<nav class="mobile" id="mobile">
-  <a href="../index.html">Home</a>
-  <a href="../hire/">Hire Khem</a>
-  <a href="index.html" class="here">Hunate</a>
-  <a href="https://hunate.org/movement/join/" target="_blank" rel="noopener" class="cta">Join</a>
+<nav class="mobile" id="mobile" aria-label="Mobile">
+  <a href="/">Home</a>
+  <a href="/hire/">Hire Khem</a>
+  <a href="/hunate/" class="here" aria-current="page">Hunate</a>
+  <a href="https://hunate.org/movement/join/" target="_blank" rel="noopener" class="cta">Join Hunate</a>
 </nav>
 
 <div class="subnav">
   <div class="wrap subnav-in">
     <span class="nav-label">On this page</span>
     <a href="#idea">The Idea</a>
-    <a href="#parts">How It Grew</a>
+    <a href="#grew">How It Grew</a>
     <a href="#story">Story</a>
     <a href="#works">Works</a>
     <a href="#books">Books</a>
     <a href="#join">Join</a>
+    <a href="#contact">Contact</a>
+    <span class="swipe">swipe &rarr;</span>
   </div>
 </div>
 
+<main id="main">
 <!-- HERO -->
-<section class="hhero">
-  <div class="hhero-bg"></div>
-  <div class="hhero-veil"></div>
-  <div class="hhero-inner">
-    <img class="hlogo rv in" src="../assets/img/hunate/logo-hq-stacked.svg" alt="Hunate HQ logo">
-    <h1 class="rv in d2">Researching better ways to live on Earth.</h1>
-    <p class="rv in d2">My lifelong research on living in balance with nature and technology. Since 2013, from Damak, Nepal. We prove it by building it: an HQ in Damak, redesigned homes, four businesses and nine books.</p>
-    <div class="hhero-cta rv in d3">
+<section class="whero">
+  <div class="whero-bg"><img src="/assets/img/hunate/hunate-hero.webp" alt="" fetchpriority="high"></div>
+  <div class="whero-veil"></div>
+  <div class="wrap whero-inner">
+    <img class="hmark rv in" src="/assets/img/hunate/logo-hq-stacked.svg" alt="Hunate HQ logo" width="150" height="150">
+    <span class="eyebrow rv in">Hunate · Damak, Nepal · Since 2013</span>
+    <h1 class="rv in d1">Researching better ways to <em>live on Earth</em></h1>
+    <p class="rv in d2">My lifelong research on living in balance with nature and technology. We prove it by building it: an HQ in Damak, redesigned homes, four businesses and nine books.</p>
+    <div class="whero-actions rv in d3">
       <a href="https://hunate.org/" target="_blank" rel="noopener" class="btn">Visit hunate.org</a>
-      <a href="#books" class="btn-akasha">Read the books</a>
+      <a href="#books" class="btn-line">Read the books</a>
     </div>
   </div>
 </section>
 
-<!-- THE IDEA -->
-<section class="hband" id="idea">
+<!-- IDEA -->
+<section class="band" id="idea">
   <div class="wrap">
-    <div class="hhead rv">
-      <div class="prana-rule"></div>
-      <span class="eyebrow" style="display:block;margin-top:18px">The Idea</span>
-      <h2>Humanity, Nature, Technology. In balance.</h2>
+    <div class="shead center rv">
+      <span class="eyebrow">01 · The Idea</span>
+      <h2>Humanity, Nature, Technology. <em class="gold">In balance.</em></h2>
     </div>
-    <div class="idea-lead rv">
+    <div class="lead-wrap rv">
       <p>Family, school, food, health, money, politics. The systems we were born into are failing together, so there is no single fix. <strong>Think for yourself, and look around.</strong></p>
       <p>Hunate is one path among many. The name is the whole idea: three forces that must move together.</p>
     </div>
-    <div class="pillars rv">
-      <div class="pillar"><div class="pk"><b>HU</b>MANITY</div><div class="pd">Self, family, community. Knowing who you are.</div></div>
-      <div class="pillar"><div class="pk"><b>NA</b>TURE</div><div class="pd">Soil, body, land. Give back more than you take.</div></div>
-      <div class="pillar"><div class="pk"><b>TE</b>CHNOLOGY</div><div class="pd">Tools that serve life, not profit or control.</div></div>
+    <div class="tri">
+      <div class="trio rv"><div class="k"><em>Hu</em>manity</div><p>Self, family, community. Knowing who you are.</p></div>
+      <div class="trio rv d1"><div class="k"><em>Na</em>ture</div><p>Soil, body, land. Give back more than you take.</p></div>
+      <div class="trio rv d2"><div class="k"><em>Te</em>chnology</div><p>Tools that serve life, not profit or control.</p></div>
     </div>
-    <div class="notwe rv">Not an NGO. Not a company. Not a religion. <b>Research, proven by building it.</b></div>
+    <p class="notwe rv">Not an NGO. Not a company. Not a religion. <b>Research, proven by building it.</b></p>
   </div>
 </section>
 
 <!-- HOW IT GREW -->
-<section class="hband alt" id="parts">
+<section class="band cream3" id="grew">
   <div class="wrap">
-    <div class="hhead rv">
-      <div class="prana-rule"></div>
-      <span class="eyebrow" style="display:block;margin-top:18px">How It Grew</span>
-      <h2>One idea. Projects. Businesses.</h2>
+    <div class="shead center rv">
+      <span class="eyebrow">02 · How It Grew</span>
+      <h2>One idea. Projects. <em class="gold">Businesses.</em></h2>
       <p>The ideology is the root. Projects put it to work. Businesses pay the way.</p>
     </div>
-    <div class="grp rv">Ideology<span>What we believe, and why.</span></div>
-    <div class="parts g3 rv">
-      <a class="part" style="--pc:#BFA878" href="https://hunate.org/ideology/hunate/" target="_blank" rel="noopener"><span class="pn">01</span><h3>Hunate: the research</h3><p>Since 2013: how to live on Earth in balance with nature and technology.</p><span class="go">Read &rarr;</span></a>
-      <a class="part" style="--pc:#BFA878" href="https://hunate.org/ideology/hunateculture/" target="_blank" rel="noopener"><span class="pn">02</span><h3>Hunateculture</h3><p>The life design system that came out of the research. Five dimensions.</p><span class="go">Read &rarr;</span></a>
-      <a class="part" style="--pc:#BFA878" href="https://hunate.org/ideology/hunatian/" target="_blank" rel="noopener"><span class="pn">03</span><h3>Hunatian</h3><p>A person who lives it. It starts with thirteen tasks.</p><span class="go">Read &rarr;</span></a>
-    </div>
-    <div class="grp rv">Projects<span>Where the ideas meet the ground.</span></div>
-    <div class="parts g3 rv">
-      <a class="part" style="--pc:#111111" href="https://hunate.org/projects/joon-project/" target="_blank" rel="noopener"><span class="pn">COMPLETED</span><h3>The Joon Project</h3><p>2013 to 2023. Where it all began.</p><span class="go">The story &rarr;</span></a>
-      <a class="part" style="--pc:#4A4A4A" href="https://hunate.org/movement/" target="_blank" rel="noopener"><span class="pn">ACTIVE</span><h3>Hunate Movement</h3><p>A team first, then Hunate Hubs: 7 families, 7 orphanages, 7 provinces.</p><span class="go">The movement &rarr;</span></a>
-      <a class="part" style="--pc:#BFA878" href="https://hunate.org/hq/" target="_blank" rel="noopener"><span class="pn">ACTIVE</span><h3>Building Hunate HQ</h3><p>Our base in Damak. Being designed now. Visit or volunteer.</p><span class="go">The HQ &rarr;</span></a>
-    </div>
-    <div class="grp rv">Businesses<span>Honest work that keeps it all alive.</span></div>
-    <div class="parts g4 rv">
-      <a class="part" style="--pc:#12A150" href="https://hunate.org/culture-farm/" target="_blank" rel="noopener"><span class="pn">01</span><h3>Hunate Culture Farm</h3><p>Grown slow. Grown clean. Food, herbs, seeds and the Farm Shop.</p><span class="go">The farm &rarr;</span></a>
-      <a class="part" style="--pc:#CB102C" href="https://hunate.org/eco-hotel/" target="_blank" rel="noopener"><span class="pn">02</span><h3>Hunate Eco Hotel</h3><p>Stay the night. Eat by the season. Gather.</p><span class="go">The hotel &rarr;</span></a>
-      <a class="part" style="--pc:#0A4BA6" href="https://hunate.org/open-school/" target="_blank" rel="noopener"><span class="pn">03</span><h3>Hunate Open School</h3><p>Courses from real life: swimming, Becoming Hunatian, farming, yoga.</p><span class="go">The school &rarr;</span></a>
-      <a class="part" style="--pc:#FF7A1A" href="https://hunate.org/life-studio/" target="_blank" rel="noopener"><span class="pn">04</span><h3>Hunate Life Studio</h3><p>Guidance for life, family, home and business. First talk free.</p><span class="go">The studio &rarr;</span></a>
-    </div>
-    <div class="vision-note rv">The plan: a team first. Then <strong>7 families and 7 orphanages</strong> in Nepal's 7 provinces become Hunate Hubs. Then 77 districts, 7 countries, 7 continents. <a href="https://hunate.org/movement/#plan" target="_blank" rel="noopener" style="color:var(--prana);border-bottom:1px solid currentColor">See the plan &rarr;</a></div>
+    <div class="grp rv"><h3>Ideology</h3><span>What we believe, and why.</span></div>
+    <div class="cards c3"><a class="pcard rv" style="--pc:#BFA878" href="https://hunate.org/ideology/hunate/" target="_blank" rel="noopener"><span class="pn">01</span><h3>Hunate: the research</h3><p>Since 2013: how to live on Earth in balance with nature and technology.</p><span class="go">Read &rarr;</span></a><a class="pcard rv" style="--pc:#BFA878" href="https://hunate.org/ideology/hunateculture/" target="_blank" rel="noopener"><span class="pn">02</span><h3>Hunateculture</h3><p>The life design system that came out of the research. Five dimensions.</p><span class="go">Read &rarr;</span></a><a class="pcard rv" style="--pc:#BFA878" href="https://hunate.org/ideology/hunatian/" target="_blank" rel="noopener"><span class="pn">03</span><h3>Hunatian</h3><p>A person who lives it. It starts with thirteen tasks.</p><span class="go">Read &rarr;</span></a></div>
+    <div class="grp rv"><h3>Projects</h3><span>Where the ideas meet the ground.</span></div>
+    <div class="cards c3"><a class="pcard rv" style="--pc:#0D0D0B" href="https://hunate.org/projects/joon-project/" target="_blank" rel="noopener"><span class="pn">Completed</span><h3>The Joon Project</h3><p>2013 to 2023. Where it all began.</p><span class="go">The story &rarr;</span></a><a class="pcard rv" style="--pc:#4A4A4A" href="https://hunate.org/movement/" target="_blank" rel="noopener"><span class="pn">Active</span><h3>Hunate Movement</h3><p>A team first, then Hunate Hubs: 7 families, 7 orphanages, 7 provinces.</p><span class="go">The movement &rarr;</span></a><a class="pcard rv" style="--pc:#BFA878" href="https://hunate.org/hq/" target="_blank" rel="noopener"><span class="pn">Active</span><h3>Building Hunate HQ</h3><p>Our base in Damak. Being designed now. Visit or volunteer.</p><span class="go">The HQ &rarr;</span></a></div>
+    <div class="grp rv"><h3>Businesses</h3><span>Honest work that keeps it all alive.</span></div>
+    <div class="cards c4"><a class="pcard rv" style="--pc:#12A150" href="https://hunate.org/culture-farm/" target="_blank" rel="noopener"><span class="pn">01</span><h3>Hunate Culture Farm</h3><p>Grown slow. Grown clean. Food, herbs, seeds and the Farm Shop.</p><span class="go">The farm &rarr;</span></a><a class="pcard rv" style="--pc:#CB102C" href="https://hunate.org/eco-hotel/" target="_blank" rel="noopener"><span class="pn">02</span><h3>Hunate Eco Hotel</h3><p>Stay the night. Eat by the season. Gather.</p><span class="go">The hotel &rarr;</span></a><a class="pcard rv" style="--pc:#0A4BA6" href="https://hunate.org/open-school/" target="_blank" rel="noopener"><span class="pn">03</span><h3>Hunate Open School</h3><p>Courses from real life: swimming, Becoming Hunatian, farming, yoga.</p><span class="go">The school &rarr;</span></a><a class="pcard rv" style="--pc:#FF7A1A" href="https://hunate.org/life-studio/" target="_blank" rel="noopener"><span class="pn">04</span><h3>Hunate Life Studio</h3><p>Guidance for life, family, home and business. First talk free.</p><span class="go">The studio &rarr;</span></a></div>
+    <p class="plan rv">The plan: a team first. Then <strong>7 families and 7 orphanages</strong> in Nepal's 7 provinces become Hunate Hubs. Then 77 districts, 7 countries, 7 continents. <a class="btn-line" href="https://hunate.org/movement/#plan" target="_blank" rel="noopener">See the plan</a></p>
   </div>
 </section>
 
 <!-- STORY -->
-<section class="hband" id="story">
-  <div class="wrap story-grid">
-    <div class="rv"><img src="../assets/img/hunate/hunate-origin.webp" alt="The first Joon Project presentation to friends, 2016"></div>
-    <div class="rv d1">
-      <span class="eyebrow">The Story</span>
-      <h2 style="margin-top:10px">It started with one question.</h2>
+<section class="band" id="story">
+  <div class="wrap about-grid">
+    <div class="rv"><img src="/assets/img/hunate/hunate-origin.webp" alt="The first Joon Project presentation to friends, 2016" loading="lazy" decoding="async" width="1200" height="800"></div>
+    <div class="about-body rv d1">
+      <span class="eyebrow">03 · The Story</span>
+      <h2>It started with <em class="gold">one question</em></h2>
       <p>What does it mean to be human? I started asking in 2013. It became <strong>The Joon Project</strong>, and in 2016 I shared it with a small room of friends.</p>
       <p>Then came real work. A hut built by hand. Free Friday music. An orphanage turned into a home. A festival without money. Joon paused in 2023.</p>
       <p>In the quiet years after, it became <strong>Hunate</strong>: research, a movement, an HQ in Damak and four businesses.</p>
       <p>I don't walk it alone. <strong>Ganga (Merina) Bishwakarma</strong> joined in 2022. Today she is co-founder, spokesperson and the face of Hunate.</p>
-      <div class="story-links"><a href="https://hunate.org/co-founders/" target="_blank" rel="noopener" class="btn-akasha">Meet the co-founders</a><a href="https://gangabishwakarma.com.np/" target="_blank" rel="noopener" class="btn-akasha">Ganga's website</a></div>
+      <div class="actions"><a class="btn" href="https://hunate.org/co-founders/" target="_blank" rel="noopener">Meet the co-founders</a><a class="btn-line" href="https://gangabishwakarma.com.np/" target="_blank" rel="noopener">Ganga's website</a></div>
     </div>
   </div>
 </section>
 
 <!-- WORKS -->
-<section class="hband alt" id="works">
+<section class="band cream3" id="works">
   <div class="wrap">
-    <div class="hhead rv">
-      <div class="prana-rule"></div>
-      <span class="eyebrow" style="display:block;margin-top:18px">The Works</span>
+    <div class="shead center rv">
+      <span class="eyebrow">04 · The Works</span>
       <h2>Proof on the ground</h2>
       <p>Real days, real hands, real people. Eastern Nepal.</p>
     </div>
-    <div class="works rv">
-      <div class="work"><img src="../assets/img/hunate/w-permaculture.webp" alt="Permaculture workshop"><div class="work-cap"><b>Permaculture</b><span>Designing food and soil systems</span></div></div>
-      <div class="work"><img src="../assets/img/hunate/w-eyecheck.webp" alt="Orphanage care"><div class="work-cap"><b>Hamro Orphanage</b><span>A home, not an institution</span></div></div>
-      <div class="work"><img src="../assets/img/hunate/w-camp.webp" alt="Children's scout camp"><div class="work-cap"><b>Joon Camp</b><span>Learning in nature with children</span></div></div>
-      <div class="work"><img src="../assets/img/hunate/w-joonhouse.webp" alt="Joon House gatherings"><div class="work-cap"><b>The Joon House</b><span>Where the community meets</span></div></div>
-      <div class="work"><img src="../assets/img/hunate/w-music.webp" alt="Music and festival nights"><div class="work-cap"><b>Joon Festival</b><span>Music, fire, and gathering</span></div></div>
-      <div class="work"><img src="../assets/img/hunate/w-field.webp" alt="Working the land together"><div class="work-cap"><b>On the Land</b><span>Building and growing by hand</span></div></div>
-    </div>
+    <div class="works"><figure class="rv"><img class="soft" src="/assets/img/hunate/w-permaculture.webp" alt="Permaculture workshop" loading="lazy" decoding="async" width="680" height="680"><figcaption><b>Permaculture</b><span>Designing food and soil systems</span></figcaption></figure><figure class="rv"><img class="soft" src="/assets/img/hunate/w-eyecheck.webp" alt="Orphanage care" loading="lazy" decoding="async" width="680" height="680"><figcaption><b>Hamro Orphanage</b><span>A home, not an institution</span></figcaption></figure><figure class="rv"><img class="soft" src="/assets/img/hunate/w-camp.webp" alt="Children's scout camp" loading="lazy" decoding="async" width="680" height="680"><figcaption><b>Joon Camp</b><span>Learning in nature with children</span></figcaption></figure><figure class="rv"><img class="soft" src="/assets/img/hunate/w-joonhouse.webp" alt="Joon House gatherings" loading="lazy" decoding="async" width="680" height="680"><figcaption><b>The Joon House</b><span>Where the community meets</span></figcaption></figure><figure class="rv"><img class="soft" src="/assets/img/hunate/w-music.webp" alt="Music and festival nights" loading="lazy" decoding="async" width="680" height="680"><figcaption><b>Joon Festival</b><span>Music, fire, and gathering</span></figcaption></figure><figure class="rv"><img class="soft" src="/assets/img/hunate/w-field.webp" alt="Working the land together" loading="lazy" decoding="async" width="680" height="680"><figcaption><b>On the Land</b><span>Building and growing by hand</span></figcaption></figure></div>
   </div>
 </section>
 
-<!-- COSMIC BAND -->
-<section class="cosmic">
-  <div class="cosmic-bg"></div>
-  <div class="cosmic-veil"></div>
-  <div class="cosmic-q rv">
-    <p>The future is not built. It is grown.</p>
-    <div class="by">Humanity · Nature · Technology · In balance</div>
-  </div>
+<!-- QUOTE -->
+<section class="vow-band" aria-label="Quote">
+  <img src="/assets/img/hunate/hunate-band.webp" alt="" loading="lazy" decoding="async">
+  <div class="vov"></div>
+  <div class="q rv"><span class="e">Humanity · Nature · Technology · In balance</span><p>The future is not built. It is grown.</p></div>
 </section>
 
 <!-- BOOKS -->
-<section class="hband alt" id="books">
+<section class="band" id="books">
   <div class="wrap">
-    <div class="hhead rv">
-      <div class="prana-rule"></div>
-      <span class="eyebrow" style="display:block;margin-top:18px">The Library</span>
-      <h2>Nine books. Free.</h2>
+    <div class="shead center rv">
+      <span class="eyebrow">05 · The Library</span>
+      <h2>Nine books. <em class="gold">Free.</em></h2>
       <p>Read them, share them, translate them. With credit.</p>
     </div>
-    <div class="books nine rv">
-      <div class="book"><img class="cover" src="../assets/img/hunate/books/book-1.webp" alt="Roots, book 1 cover" width="92" height="138"><div class="bx"><span class="bn">BOOK 1</span><h4>Roots</h4><p>From a Bhojpur village to ten days of silence. My own voice.</p><a class="bdl" href="https://hunate.org/files/roots.pdf" target="_blank" rel="noopener">Read / Download &rarr;</a></div></div>
-      <div class="book"><img class="cover" src="../assets/img/hunate/books/book-2.webp" alt="The Joon Project, book 2 cover" width="92" height="138"><div class="bx"><span class="bn">BOOK 2</span><h4>The Joon Project</h4><p>From the idea to Hunate Culture Farm.</p><a class="bdl" href="https://hunate.org/files/the-joon-project.pdf" target="_blank" rel="noopener">Read / Download &rarr;</a></div></div>
-      <div class="book"><img class="cover" src="../assets/img/hunate/books/book-3.webp" alt="The Hunate Book, book 3 cover" width="92" height="138"><div class="bx"><span class="bn">BOOK 3</span><h4>The Hunate Book</h4><p>Why Hunate exists, and its five parts.</p><a class="bdl" href="https://hunate.org/files/the-hunate-book.pdf" target="_blank" rel="noopener">Read / Download &rarr;</a></div></div>
-      <div class="book"><img class="cover" src="../assets/img/hunate/books/book-4.webp" alt="The Failing Systems, book 4 cover" width="92" height="138"><div class="bx"><span class="bn">BOOK 4</span><h4>The Failing Systems</h4><p>Thirty systems, the data, and what Hunate does instead.</p><a class="bdl" href="https://hunate.org/files/the-failing-systems.pdf" target="_blank" rel="noopener">Read / Download &rarr;</a></div></div>
-      <div class="book"><img class="cover" src="../assets/img/hunate/books/book-5.webp" alt="Hunateculture: the sciences, book 5 cover" width="92" height="138"><div class="bx"><span class="bn">BOOK 5</span><h4>Hunateculture: the sciences</h4><p>The sciences a life is designed with.</p><a class="bdl" href="https://hunate.org/files/hunateculture-sciences.pdf" target="_blank" rel="noopener">Read / Download &rarr;</a></div></div>
-      <div class="book"><img class="cover" src="../assets/img/hunate/books/book-6.webp" alt="Hunateculture: designing a life, book 6 cover" width="92" height="138"><div class="bx"><span class="bn">BOOK 6</span><h4>Hunateculture: designing a life</h4><p>The five dimensions and the design process.</p><a class="bdl" href="https://hunate.org/files/hunateculture-designing.pdf" target="_blank" rel="noopener">Read / Download &rarr;</a></div></div>
-      <div class="book"><img class="cover" src="../assets/img/hunate/books/book-7.webp" alt="Becoming Hunatian, book 7 cover" width="92" height="138"><div class="bx"><span class="bn">BOOK 7</span><h4>Becoming Hunatian</h4><p>Thirteen tasks to rebuild yourself, in about three months.</p><a class="bdl" href="https://hunate.org/files/becoming-hunatian.pdf" target="_blank" rel="noopener">Read / Download &rarr;</a></div></div>
-      <div class="book"><img class="cover" src="../assets/img/hunate/books/book-8.webp" alt="The Hunate Movement, book 8 cover" width="92" height="138"><div class="bx"><span class="bn">BOOK 8</span><h4>The Hunate Movement</h4><p>The plan, and how the movement governs itself.</p><a class="bdl" href="https://hunate.org/files/the-hunate-movement.pdf" target="_blank" rel="noopener">Read / Download &rarr;</a></div></div>
-      <div class="book"><img class="cover" src="../assets/img/hunate/books/book-9.webp" alt="Joining Hunate, book 9 cover" width="92" height="138"><div class="bx"><span class="bn">BOOK 9</span><h4>Joining Hunate</h4><p>Every way in, and how to take it.</p><a class="bdl" href="https://hunate.org/files/joining-hunate.pdf" target="_blank" rel="noopener">Read / Download &rarr;</a></div></div>
-    </div>
-    <div class="libmore rv"><a href="https://hunate.org/library/" target="_blank" rel="noopener" class="btn-akasha">The full library on hunate.org</a></div>
+    <div class="books"><article class="book rv"><img src="/assets/img/hunate/books/book-1.webp" alt="Cover of Roots" loading="lazy" decoding="async" width="88" height="132"><div><span class="bn">Book 1</span><h3>Roots</h3><p>From a Bhojpur village to ten days of silence. My own voice.</p><a class="btn-line" href="https://hunate.org/files/roots.pdf" target="_blank" rel="noopener">Read or download</a></div></article><article class="book rv"><img src="/assets/img/hunate/books/book-2.webp" alt="Cover of The Joon Project" loading="lazy" decoding="async" width="88" height="132"><div><span class="bn">Book 2</span><h3>The Joon Project</h3><p>From the idea to Hunate Culture Farm.</p><a class="btn-line" href="https://hunate.org/files/the-joon-project.pdf" target="_blank" rel="noopener">Read or download</a></div></article><article class="book rv"><img src="/assets/img/hunate/books/book-3.webp" alt="Cover of The Hunate Book" loading="lazy" decoding="async" width="88" height="132"><div><span class="bn">Book 3</span><h3>The Hunate Book</h3><p>Why Hunate exists, and how it is built.</p><a class="btn-line" href="https://hunate.org/files/the-hunate-book.pdf" target="_blank" rel="noopener">Read or download</a></div></article><article class="book rv"><img src="/assets/img/hunate/books/book-4.webp" alt="Cover of The Failing Systems" loading="lazy" decoding="async" width="88" height="132"><div><span class="bn">Book 4</span><h3>The Failing Systems</h3><p>Thirty systems, the data, and what Hunate does instead.</p><a class="btn-line" href="https://hunate.org/files/the-failing-systems.pdf" target="_blank" rel="noopener">Read or download</a></div></article><article class="book rv"><img src="/assets/img/hunate/books/book-5.webp" alt="Cover of Hunateculture: the sciences" loading="lazy" decoding="async" width="88" height="132"><div><span class="bn">Book 5</span><h3>Hunateculture: the sciences</h3><p>The sciences a life is designed with.</p><a class="btn-line" href="https://hunate.org/files/hunateculture-sciences.pdf" target="_blank" rel="noopener">Read or download</a></div></article><article class="book rv"><img src="/assets/img/hunate/books/book-6.webp" alt="Cover of Hunateculture: designing a life" loading="lazy" decoding="async" width="88" height="132"><div><span class="bn">Book 6</span><h3>Hunateculture: designing a life</h3><p>The five dimensions and the design process.</p><a class="btn-line" href="https://hunate.org/files/hunateculture-designing.pdf" target="_blank" rel="noopener">Read or download</a></div></article><article class="book rv"><img src="/assets/img/hunate/books/book-7.webp" alt="Cover of Becoming Hunatian" loading="lazy" decoding="async" width="88" height="132"><div><span class="bn">Book 7</span><h3>Becoming Hunatian</h3><p>Thirteen tasks to rebuild yourself, in about three months.</p><a class="btn-line" href="https://hunate.org/files/becoming-hunatian.pdf" target="_blank" rel="noopener">Read or download</a></div></article><article class="book rv"><img src="/assets/img/hunate/books/book-8.webp" alt="Cover of The Hunate Movement" loading="lazy" decoding="async" width="88" height="132"><div><span class="bn">Book 8</span><h3>The Hunate Movement</h3><p>The plan, and how the movement governs itself.</p><a class="btn-line" href="https://hunate.org/files/the-hunate-movement.pdf" target="_blank" rel="noopener">Read or download</a></div></article><article class="book rv"><img src="/assets/img/hunate/books/book-9.webp" alt="Cover of Joining Hunate" loading="lazy" decoding="async" width="88" height="132"><div><span class="bn">Book 9</span><h3>Joining Hunate</h3><p>Every way in, and how to take it.</p><a class="btn-line" href="https://hunate.org/files/joining-hunate.pdf" target="_blank" rel="noopener">Read or download</a></div></article></div>
+    <div class="center-cta rv"><a class="btn" href="https://hunate.org/library/" target="_blank" rel="noopener">The full library on hunate.org</a></div>
   </div>
 </section>
 
 <!-- JOIN -->
-<section class="hband" id="join">
+<section class="band cream3" id="join">
   <div class="wrap">
-    <div class="hhead rv">
-      <div class="prana-rule"></div>
-      <span class="eyebrow" style="display:block;margin-top:18px">Join</span>
-      <h2>We are looking for humans</h2>
+    <div class="shead center rv">
+      <span class="eyebrow">06 · Join</span>
+      <h2>We are looking for <em class="gold">humans</em></h2>
       <p>Thinkers, builders, healers, farmers and engineers. Skills and lived experience matter, not certificates.</p>
     </div>
-    <div class="roles rv">
-      <div class="role"><h4>Thinkers &amp; Guides</h4><ul><li>Free Thinkers</li><li>Visionaries</li><li>Lawyers</li><li>Social Engineers</li><li>Journalists</li></ul></div>
-      <div class="role"><h4>Ancient &amp; Natural Knowledge</h4><ul><li>Astrologers</li><li>Ayurveda Experts</li><li>Vastu Consultants</li><li>Yoga &amp; Meditation Guides</li></ul></div>
-      <div class="role"><h4>Land &amp; Food Systems</h4><ul><li>Permaculture Designers</li><li>Gardeners</li><li>Potters</li></ul></div>
-      <div class="role"><h4>Design &amp; Construction</h4><ul><li>Eco Architects</li><li>Civil Engineers</li><li>Carpenters &amp; Builders</li><li>Plumbers, Welders, Ironsmiths</li></ul></div>
-      <div class="role"><h4>Engineering &amp; Technology</h4><ul><li>Renewable Energy Engineers</li><li>Computer Engineers</li><li>Mechanical Engineers</li></ul></div>
-      <div class="role"><h4>Community, Media &amp; Education</h4><ul><li>Teachers</li><li>Community Organisers</li><li>Cinematographers &amp; Photographers</li><li>Writers, Artists &amp; More</li></ul></div>
+    <div class="roles rv"><span class="pill">Free Thinkers</span><span class="pill">Visionaries</span><span class="pill">Lawyers</span><span class="pill">Social Engineers</span><span class="pill">Journalists</span><span class="pill">Astrologers</span><span class="pill">Ayurveda Experts</span><span class="pill">Vastu Consultants</span><span class="pill">Yoga &amp; Meditation Guides</span><span class="pill">Permaculture Designers</span><span class="pill">Gardeners</span><span class="pill">Potters</span><span class="pill">Eco Architects</span><span class="pill">Civil Engineers</span><span class="pill">Carpenters &amp; Builders</span><span class="pill">Plumbers, Welders, Ironsmiths</span><span class="pill">Renewable Energy Engineers</span><span class="pill">Computer Engineers</span><span class="pill">Mechanical Engineers</span><span class="pill">Teachers</span><span class="pill">Community Organisers</span><span class="pill">Cinematographers &amp; Photographers</span><span class="pill">Writers, Artists &amp; More</span></div>
+    <div class="phases">
+      <div class="phase rv"><div class="n">01</div><h4>Read</h4><p>Read the books. The first filter, and the first gift.</p></div>
+      <div class="phase rv d1"><div class="n">02</div><h4>Pick your door</h4><p>Core team, Hub, volunteer, visit, stay, studio or a course.</p></div>
+      <div class="phase rv d2"><div class="n">03</div><h4>Apply</h4><p>Fill the short form on hunate.org. We reply on WhatsApp.</p></div>
     </div>
-    <div class="joinflow rv">
-      <div class="jf"><div class="n">01</div><h4>Read</h4><p>Read the books. The first filter, and the first gift.</p></div>
-      <div class="jf"><div class="n">02</div><h4>Pick your door</h4><p>Core team, Hub, volunteer, visit, stay, studio or a course.</p></div>
-      <div class="jf"><div class="n">03</div><h4>Apply</h4><p>Fill the short form on hunate.org. We reply on WhatsApp.</p></div>
-    </div>
-    <div class="doors rv">
-      <a class="btn-akasha" href="https://hunate.org/movement/join/" target="_blank" rel="noopener">All ways to join</a>
-      <a class="btn-akasha" href="https://hunate.org/movement/core-team/" target="_blank" rel="noopener">Join the core team</a>
-      <a class="btn-akasha" href="https://hunate.org/movement/hubs/" target="_blank" rel="noopener">Become a Hunate Hub</a>
-      <a class="btn-akasha" href="https://hunate.org/hq/volunteer/" target="_blank" rel="noopener">Volunteer at HQ</a>
-      <a class="btn-akasha" href="https://hunate.org/hq/visit/" target="_blank" rel="noopener">Day visit</a>
-      <a class="btn-akasha" href="https://hunate.org/eco-hotel/" target="_blank" rel="noopener">Stay at the Eco Hotel</a>
-      <a class="btn-akasha" href="https://hunate.org/life-studio/" target="_blank" rel="noopener">Life Studio: first talk free</a>
-      <a class="btn-akasha" href="https://hunate.org/open-school/" target="_blank" rel="noopener">Join a course</a>
-      <a class="btn-akasha" href="https://hunate.org/donate/" target="_blank" rel="noopener">Give</a>
-    </div>
+    <div class="doors rv"><a class="main" href="https://hunate.org/movement/join/" target="_blank" rel="noopener">All ways to join</a><a href="https://hunate.org/movement/core-team/" target="_blank" rel="noopener">Join the core team</a><a href="https://hunate.org/movement/hubs/" target="_blank" rel="noopener">Become a Hunate Hub</a><a href="https://hunate.org/hq/volunteer/" target="_blank" rel="noopener">Volunteer at HQ</a><a href="https://hunate.org/hq/visit/" target="_blank" rel="noopener">Day visit</a><a href="https://hunate.org/eco-hotel/" target="_blank" rel="noopener">Stay at the Eco Hotel</a><a href="https://hunate.org/life-studio/" target="_blank" rel="noopener">Life Studio: first talk free</a><a href="https://hunate.org/open-school/" target="_blank" rel="noopener">Join a course</a><a href="https://hunate.org/donate/" target="_blank" rel="noopener">Give</a></div>
   </div>
 </section>
 
 <!-- CONTACT -->
-<section class="hcontact" id="contact">
+<section class="contact" id="contact">
   <div class="wrap">
-    <span class="eyebrow rv">Connect</span>
-    <h2 class="rv" style="margin-top:12px">Find Hunate</h2>
+    <span class="eyebrow rv">07 · Contact</span>
+    <h2 class="rv" style="margin-top:12px">Find <em class="gold">Hunate</em></h2>
     <p class="rv">Ask anything. Follow the work.</p>
-    <div class="hicons rv"><a href="https://wa.me/9779816860282" target="_blank" rel="noopener" class="wa" aria-label="WhatsApp" title="WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.945C.16 5.335 5.495 0 12.05 0a11.817 11.817 0 018.413 3.488 11.824 11.824 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 001.51 5.26l-.999 3.648 3.477-.957zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413z"/></svg></a><a href="mailto:mail@hunate.org" aria-label="Email" title="Email"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12.713l-11.985-9.713h23.97l-11.985 9.713zm0 2.574l-12-9.725v15.438h24v-15.438l-12 9.725z"/></svg></a><a href="https://maps.app.goo.gl/9N4izMoxcV6ujAJL9" target="_blank" rel="noopener" aria-label="Hunate Culture Farm on the map" title="Damak, Jhapa, Nepal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C7.802 0 4 3.403 4 7.602 4 11.8 7.469 16.812 12 24c4.531-7.188 8-12.2 8-16.398C20 3.403 16.199 0 12 0zm0 11a3 3 0 110-6 3 3 0 010 6z"/></svg></a></div>
-    <div class="hsocs rv">
-      <div class="hsocrow"><div class="who">Hunate HQ</div><div class="hsoc"><a href="https://www.youtube.com/@hunatehq" target="_blank" rel="noopener" aria-label="YouTube @hunatehq" title="YouTube @hunatehq"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a><a href="https://www.facebook.com/hunatehq" target="_blank" rel="noopener" aria-label="Facebook @hunatehq" title="Facebook @hunatehq"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a><a href="https://www.instagram.com/hunatehq" target="_blank" rel="noopener" aria-label="Instagram @hunatehq" title="Instagram @hunatehq"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg></a><a href="https://www.tiktok.com/@hunatehq" target="_blank" rel="noopener" aria-label="TikTok @hunatehq" title="TikTok @hunatehq"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a><a href="https://www.linkedin.com/company/hunate-hq" target="_blank" rel="noopener" aria-label="LinkedIn Hunate HQ" title="LinkedIn Hunate HQ"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z"/></svg></a></div></div>
-      <div class="hsocrow"><div class="who">Hunate Movement</div><div class="hsoc"><a href="https://www.youtube.com/@hunatemovement" target="_blank" rel="noopener" aria-label="YouTube @hunatemovement" title="YouTube @hunatemovement"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a><a href="https://www.facebook.com/hunatemovement" target="_blank" rel="noopener" aria-label="Facebook @hunatemovement" title="Facebook @hunatemovement"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a><a href="https://www.instagram.com/hunatemovement" target="_blank" rel="noopener" aria-label="Instagram @hunatemovement" title="Instagram @hunatemovement"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg></a><a href="https://www.tiktok.com/@hunatemovement" target="_blank" rel="noopener" aria-label="TikTok @hunatemovement" title="TikTok @hunatemovement"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a></div></div>
-      <div class="hsocrow"><div class="who">Hunate Culture Farm</div><div class="hsoc"><a href="https://www.youtube.com/@hunateculturefarm" target="_blank" rel="noopener" aria-label="YouTube @hunateculturefarm" title="YouTube @hunateculturefarm"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a><a href="https://www.facebook.com/hunateculturefarm" target="_blank" rel="noopener" aria-label="Facebook @hunateculturefarm" title="Facebook @hunateculturefarm"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a><a href="https://www.instagram.com/hunateculturefarm" target="_blank" rel="noopener" aria-label="Instagram @hunateculturefarm" title="Instagram @hunateculturefarm"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg></a><a href="https://www.tiktok.com/@hunateculturefarm" target="_blank" rel="noopener" aria-label="TikTok @hunateculturefarm" title="TikTok @hunateculturefarm"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a></div></div>
-      <div class="hsocrow"><div class="who">Hunate Eco Hotel</div><div class="hsoc"><a href="https://www.youtube.com/@hunateecohotel" target="_blank" rel="noopener" aria-label="YouTube @hunateecohotel" title="YouTube @hunateecohotel"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a><a href="https://www.facebook.com/hunateecohotel" target="_blank" rel="noopener" aria-label="Facebook @hunateecohotel" title="Facebook @hunateecohotel"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a><a href="https://www.instagram.com/hunateecohotel" target="_blank" rel="noopener" aria-label="Instagram @hunateecohotel" title="Instagram @hunateecohotel"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg></a><a href="https://www.tiktok.com/@hunateecohotel" target="_blank" rel="noopener" aria-label="TikTok @hunateecohotel" title="TikTok @hunateecohotel"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a></div></div>
-      <div class="hsocrow"><div class="who">Hunate Open School</div><div class="hsoc"><a href="https://www.youtube.com/@hunateopenschool" target="_blank" rel="noopener" aria-label="YouTube @hunateopenschool" title="YouTube @hunateopenschool"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a><a href="https://www.facebook.com/hunateopenschool" target="_blank" rel="noopener" aria-label="Facebook @hunateopenschool" title="Facebook @hunateopenschool"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a><a href="https://www.instagram.com/hunateopenschool" target="_blank" rel="noopener" aria-label="Instagram @hunateopenschool" title="Instagram @hunateopenschool"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg></a><a href="https://www.tiktok.com/@hunateopenschool" target="_blank" rel="noopener" aria-label="TikTok @hunateopenschool" title="TikTok @hunateopenschool"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a></div></div>
-      <div class="hsocrow"><div class="who">Hunate Life Studio</div><div class="hsoc"><a href="https://www.youtube.com/@hunatelifestudio" target="_blank" rel="noopener" aria-label="YouTube @hunatelifestudio" title="YouTube @hunatelifestudio"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a><a href="https://www.facebook.com/hunatelifestudio" target="_blank" rel="noopener" aria-label="Facebook @hunatelifestudio" title="Facebook @hunatelifestudio"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a><a href="https://www.instagram.com/hunatelifestudio" target="_blank" rel="noopener" aria-label="Instagram @hunatelifestudio" title="Instagram @hunatelifestudio"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg></a><a href="https://www.tiktok.com/@hunatelifestudio" target="_blank" rel="noopener" aria-label="TikTok @hunatelifestudio" title="TikTok @hunatelifestudio"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a></div></div>
+    <div class="channels rv">
+      <a href="https://wa.me/9779816860282" target="_blank" rel="noopener" class="ch-wa"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.945C.16 5.335 5.495 0 12.05 0a11.817 11.817 0 018.413 3.488 11.824 11.824 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 001.51 5.26l-.999 3.648 3.477-.957zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413z"/></svg> WhatsApp</a>
+      <a href="mailto:mail@hunate.org" class="ch-mail"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12.713l-11.985-9.713h23.97l-11.985 9.713zm0 2.574l-12-9.725v15.438h24v-15.438l-12 9.725z"/></svg> Email</a>
+      <a href="https://maps.app.goo.gl/9N4izMoxcV6ujAJL9" target="_blank" rel="noopener" class="ch-map"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C7.802 0 4 3.403 4 7.602 4 11.8 7.469 16.812 12 24c4.531-7.188 8-12.2 8-16.398C20 3.403 16.199 0 12 0zm0 11a3 3 0 110-6 3 3 0 010 6z"/></svg> Map</a>
     </div>
-    <div class="hfoot rv">
-      <div class="pillline">Humanity · Nature · Technology · In Balance</div>
+    <div class="srows rv"><div class="srow"><div class="who">Hunate HQ</div><div class="socials"><a href="https://www.youtube.com/@hunatehq" target="_blank" rel="noopener" aria-label="YouTube Hunate HQ"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a><a href="https://www.facebook.com/hunatehq" target="_blank" rel="noopener" aria-label="Facebook Hunate HQ"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a><a href="https://www.instagram.com/hunatehq" target="_blank" rel="noopener" aria-label="Instagram Hunate HQ"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg></a><a href="https://www.tiktok.com/@hunatehq" target="_blank" rel="noopener" aria-label="TikTok Hunate HQ"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a><a href="https://www.linkedin.com/company/hunate-hq" target="_blank" rel="noopener" aria-label="LinkedIn Hunate HQ"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z"/></svg></a></div></div><div class="srow"><div class="who">Hunate Movement</div><div class="socials"><a href="https://www.youtube.com/@hunatemovement" target="_blank" rel="noopener" aria-label="YouTube Hunate Movement"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a><a href="https://www.facebook.com/hunatemovement" target="_blank" rel="noopener" aria-label="Facebook Hunate Movement"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a><a href="https://www.instagram.com/hunatemovement" target="_blank" rel="noopener" aria-label="Instagram Hunate Movement"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg></a><a href="https://www.tiktok.com/@hunatemovement" target="_blank" rel="noopener" aria-label="TikTok Hunate Movement"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a></div></div><div class="srow"><div class="who">Hunate Culture Farm</div><div class="socials"><a href="https://www.youtube.com/@hunateculturefarm" target="_blank" rel="noopener" aria-label="YouTube Hunate Culture Farm"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a><a href="https://www.facebook.com/hunateculturefarm" target="_blank" rel="noopener" aria-label="Facebook Hunate Culture Farm"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a><a href="https://www.instagram.com/hunateculturefarm" target="_blank" rel="noopener" aria-label="Instagram Hunate Culture Farm"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg></a><a href="https://www.tiktok.com/@hunateculturefarm" target="_blank" rel="noopener" aria-label="TikTok Hunate Culture Farm"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a></div></div><div class="srow"><div class="who">Hunate Eco Hotel</div><div class="socials"><a href="https://www.youtube.com/@hunateecohotel" target="_blank" rel="noopener" aria-label="YouTube Hunate Eco Hotel"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a><a href="https://www.facebook.com/hunateecohotel" target="_blank" rel="noopener" aria-label="Facebook Hunate Eco Hotel"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a><a href="https://www.instagram.com/hunateecohotel" target="_blank" rel="noopener" aria-label="Instagram Hunate Eco Hotel"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg></a><a href="https://www.tiktok.com/@hunateecohotel" target="_blank" rel="noopener" aria-label="TikTok Hunate Eco Hotel"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a></div></div><div class="srow"><div class="who">Hunate Open School</div><div class="socials"><a href="https://www.youtube.com/@hunateopenschool" target="_blank" rel="noopener" aria-label="YouTube Hunate Open School"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a><a href="https://www.facebook.com/hunateopenschool" target="_blank" rel="noopener" aria-label="Facebook Hunate Open School"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a><a href="https://www.instagram.com/hunateopenschool" target="_blank" rel="noopener" aria-label="Instagram Hunate Open School"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg></a><a href="https://www.tiktok.com/@hunateopenschool" target="_blank" rel="noopener" aria-label="TikTok Hunate Open School"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a></div></div><div class="srow"><div class="who">Hunate Life Studio</div><div class="socials"><a href="https://www.youtube.com/@hunatelifestudio" target="_blank" rel="noopener" aria-label="YouTube Hunate Life Studio"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a><a href="https://www.facebook.com/hunatelifestudio" target="_blank" rel="noopener" aria-label="Facebook Hunate Life Studio"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a><a href="https://www.instagram.com/hunatelifestudio" target="_blank" rel="noopener" aria-label="Instagram Hunate Life Studio"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg></a><a href="https://www.tiktok.com/@hunatelifestudio" target="_blank" rel="noopener" aria-label="TikTok Hunate Life Studio"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a></div></div></div>
+    <div class="foot rv">
+      <div class="coords">Damak, Jhapa, Koshi, Nepal</div>
       <div class="tag">The future is not built. It is grown.</div>
-      <div class="copy">© <span id="yr"></span> Hunate · Damak, Nepal &nbsp;·&nbsp; <a href="https://hunate.org/" target="_blank" rel="noopener" style="color:inherit;border-bottom:1px solid currentColor;opacity:.75">hunate.org</a> &nbsp;·&nbsp; <a href="/privacy-policy/" style="color:inherit;border-bottom:1px solid currentColor;opacity:.75">Privacy</a></div>
+      <div class="copy">© <span id="yr"></span> Hunate · <a href="https://hunate.org/" target="_blank" rel="noopener" style="color:inherit;border-bottom:1px solid currentColor;opacity:.75">hunate.org</a> &nbsp;·&nbsp; <a href="/privacy-policy/" style="color:inherit;border-bottom:1px solid currentColor;opacity:.75">Privacy</a></div>
     </div>
   </div>
 </section>
+</main>
 
 <script>
 const hdr=document.getElementById('hdr'),bar=document.getElementById('bar');
 const burger=document.getElementById('burger'),mobile=document.getElementById('mobile');
-burger.addEventListener('click',()=>{burger.classList.toggle('x');mobile.classList.toggle('open')});
-mobile.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{burger.classList.remove('x');mobile.classList.remove('open')}));
+function setMenu(open){burger.classList.toggle('x',open);mobile.classList.toggle('open',open);burger.setAttribute('aria-expanded',open)}
+burger.addEventListener('click',()=>setMenu(!mobile.classList.contains('open')));
+mobile.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>setMenu(false)));
+document.addEventListener('keydown',e=>{if(e.key==='Escape')setMenu(false)});
 function onScroll(){const y=window.scrollY;hdr.classList.toggle('scrolled',y>20);const h=document.documentElement.scrollHeight-window.innerHeight;bar.style.width=(h>0?(y/h*100):0)+'%';}
 window.addEventListener('scroll',onScroll,{passive:true});onScroll();
-const io=new IntersectionObserver((es)=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.1});
+const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
 document.querySelectorAll('.rv:not(.in)').forEach(el=>io.observe(el));
 document.getElementById('yr').textContent=new Date().getFullYear();
-const secs=[...document.querySelectorAll('section[id]')];const links=[...document.querySelectorAll('.subnav a')];
+const secs=[...document.querySelectorAll('section[id]')],links=[...document.querySelectorAll('.subnav a')];
 function spy(){let cur=secs[0]?.id;const mid=window.scrollY+document.querySelector('.subnav').offsetHeight+120;for(const s of secs){if(s.offsetTop<=mid)cur=s.id;}links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+cur));}
 window.addEventListener('scroll',spy,{passive:true});spy();
 </script>
